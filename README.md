@@ -18,12 +18,11 @@ A simple **React + Vite + Tailwind** web app that fetches data from the [Pokémo
 
 ## 📸 Demo
 👉 Live Demo: [https://pokemon-explorer.vercel.app](https://pokemon-explorer.vercel.app)  
-👉 Demo Video: *[Add your YouTube/Drive link here]*
-
+👉 Demo Video: https://youtu.be/-6FmNpb2VsM?si=PUwacRE7R4z_-zL5
 ## ⚙️ Setup Instructions
 1. Clone the repo:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/pokemon-explorer.git
+   git clone https://github.com/Harini964876/pokemon-explorer.git
    cd pokemon-explorer
 2. Install dependencies:
    '''bash
