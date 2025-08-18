@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Pokémon Explorer 🐉
 
 A simple **React + Vite + Tailwind** web app that fetches data from the [Pokémon API](https://pokeapi.co) and displays Pokémon in a grid layout with **search, pagination, and dark/light mode toggle**.
@@ -39,3 +40,7 @@ Requirements Covered:
 ✔️ At least 10 items displayed
 ✔️ Handles loading & error states
 ✔️ Bonus: Pagination + Filtering
+=======
+# pokemon-explorer
+A React + Vite web app using the Pokémon API. Features a clean UI with grid layout, search, pagination, dark/light mode toggle, and error/loading states. Built with Tailwind CSS. 🚀
+>>>>>>> 94d2d8ac74a14e6fc6381cbb54b95db442b1bb11
